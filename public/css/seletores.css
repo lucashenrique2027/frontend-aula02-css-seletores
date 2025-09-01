@@ -1,0 +1,63 @@
+.content ul.demo {
+    list-style: none;
+}
+
+.content .demo li {
+    padding: 8px;
+    margin-bottom: 3px;
+    background-color: #f0f0f0;
+}
+
+.demo li.item {}
+
+.demo li.selected {}
+
+.demo #unico {}
+
+.demo li[data-type="attr"] {}
+
+.demo li:first-child {
+    background: #e0f7fa;
+}
+
+.demo li:last-child {
+    background: #ffe0b2;
+}
+
+.demo li:not(.ex) {
+    opacity: 0.9;
+}
+
+.demo:has(.selected) {
+    box-shadow: 0 0 10px #ffb300;
+}
+
+/* .class → este tem a classe .exemplo */
+ul.demo .exemplo {
+    font-weight: bold;
+}
+
+/* #id → este é o #unico */
+ul.demo #unico {
+    color: #1976d2;
+}
+
+/* [attr] → este tem o atributo data-type="attr" */
+ul.demo li[data-type] {
+    border-left: 4px solid #43a047;
+}
+
+@media (max-width: 768px) {
+    main {
+        flex-direction: column;
+    }
+    aside {
+        order: 2;
+        width: 100%;
+        margin-top: 1rem;
+    }
+    section.content {
+        order: 1;
+        width: 100%;
+    }
+}
